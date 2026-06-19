@@ -1,0 +1,11 @@
+# Logo asset library.
+# Only the logos referenced by the map are committed (force-added in the commit).
+# The full local library stays out of git to keep the repo lean for GitHub Pages.
+logos/*
+
+# Local / editor / OS noise
+.DS_Store
+Thumbs.db
+_*.png
+_*.txt
+node_modules/

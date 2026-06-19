@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Norwegian Financial System — an interactive map</title>
+<meta name="description" content="A living, interactive map of Norwegian finance: who holds the capital, who invests it, who intermediates, who needs it — and who oversees, advises and supplies the whole machine." />
+<meta name="theme-color" content="#FBFAF7" />
+<meta property="og:title" content="The Norwegian Financial System — an interactive map" />
+<meta property="og:description" content="Who holds Norway's capital, who invests it, who intermediates, who needs it — and who oversees, advises and supplies it. Hover to trace relationships, click to explore." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 16'%3E%3Crect width='22' height='16' fill='%23BA0C2F'/%3E%3Crect x='6' width='4' height='16' fill='%23fff'/%3E%3Crect y='6' width='22' height='4' fill='%23fff'/%3E%3Crect x='7' width='2' height='16' fill='%2300205B'/%3E%3Crect y='7' width='22' height='2' fill='%2300205B'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="brandrow">
+      <svg class="flag" viewBox="0 0 22 16" aria-hidden="true">
+        <rect width="22" height="16" fill="#BA0C2F"/><rect x="6" width="4" height="16" fill="#fff"/>
+        <rect y="6" width="22" height="4" fill="#fff"/><rect x="7" width="2" height="16" fill="#00205B"/>
+        <rect y="7" width="22" height="2" fill="#00205B"/>
+      </svg>
+      <span class="kicker">Norway · Financial landscape</span>
+      <span class="dot">›</span>
+      <span class="kicker">The expanded map · 2026</span>
+    </div>
+    <h1>The Norwegian <span class="accent">financial system</span></h1>
+    <p class="lede">From the oil fund to the corner-shop loan — a living map of who holds the capital,
+      who invests it, who intermediates, who needs it, and who oversees, advises &amp; supplies the whole
+      machine. Every line is a relationship. Hover to trace one; click any domain to go deeper.</p>
+    <div class="stats">
+      <div class="stat"><b>20</b><span>domains mapped</span></div>
+      <div class="stat"><b>150+</b><span>real institutions</span></div>
+      <div class="stat"><b>5</b><span>kinds of relationship</span></div>
+      <div class="stat"><b>1</b><span>value chain</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap toolbar-in">
+    <div class="search" id="search-wrap">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
+      <input id="search" type="search" placeholder="Search a domain or institution…" autocomplete="off" spellcheck="false" aria-label="Search the map" />
+      <button class="clear" id="search-clear" type="button" aria-label="Clear search">×</button>
+    </div>
+    <div class="legend" id="legend"><span class="legend-label">Relationships</span></div>
+    <div class="hint"><b>Hover</b> to trace · <b>click</b> a domain to explore · tap a relationship in the legend to filter</div>
+  </div>
+</div>
+
+<main class="mapwrap">
+  <div class="wrap">
+    <div id="map" role="group" aria-label="Map of the Norwegian financial system"></div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    Read it as a value chain that flows left to right — <b>capital owners</b> allocate to the
+    <b>buy side</b>, which trades through the <b>sell side</b> to reach <b>issuers</b> in the real
+    economy; ownership, dividends and returns flow back. Around the spine sit the people who
+    oversee it (regulators &amp; the central bank), fund it (banks, public capital), advise it
+    (consulting, audit &amp; law) and supply it (markets, data, energy &amp; fintech).
+    <br /><br />
+    Names are illustrative of each domain, not exhaustive — and nothing here is investment advice.
+    Logos are property of their respective owners. Built as an open, static site you can host on
+    GitHub Pages. · <a href="norway_finance_relationship_map_expanded.html">View the original static diagram →</a>
+  </div>
+</footer>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Domain details" aria-hidden="true">
+  <div class="drawer-head" id="drawer-head"></div>
+  <div class="drawer-body" id="drawer-body"></div>
+</aside>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/map.js"></script>
+</body>
+</html>
